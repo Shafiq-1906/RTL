@@ -1,0 +1,12 @@
+# Simulation and waveform outputs
+*.vcd
+*.out
+*.vvp
+*.log
+*.key
+*.vpi
+temp/
+
+# OS metadata
+.DS_Store
+Thumbs.db
